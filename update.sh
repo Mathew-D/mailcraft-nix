@@ -4,7 +4,7 @@ set -euo pipefail
 repo_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$repo_dir"
 
-api_url="https://api.github.com/repos/UCS-Care-Group/mailcraft/releases/latest"
+api_url="https://api.github.com/repos/UCSLabs/mailcraft/releases/latest"
 
 tmp_release_json=""
 tmp_file=""

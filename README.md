@@ -1,6 +1,6 @@
 # MailCraft Nix Flake
 
-Nix flake for [MailCraft](https://github.com/UCS-Care-Group/mailcraft), an open-source mail, calendar and contacts program in pure Rust (Microsoft 365, Outlook.com and IMAP). It repackages the upstream x86_64 Linux AppImage.
+Nix flake for [MailCraft](https://github.com/UCSLabs/mailcraft), an open-source mail, calendar and contacts program in pure Rust (Microsoft 365, Outlook.com and IMAP). It repackages the upstream x86_64 Linux AppImage.
 
 ## Usage
 
@@ -32,7 +32,7 @@ Fetches the latest upstream release, updates the version and hash in `package.ni
 
 ## Version
 
-Currently packages MailCraft v0.12.0
+Currently packages MailCraft v0.18.0
 
 ## Troubleshooting
 

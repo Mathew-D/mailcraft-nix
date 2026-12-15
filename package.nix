@@ -25,14 +25,14 @@
 
 stdenv.mkDerivation rec {
   pname = "mailcraft";
-  version = "0.12.0";
+  version = "0.18.0";
 
   src = appimageTools.extract {
     pname = "mailcraft";
     inherit version;
     src = fetchurl {
-      url = "https://github.com/UCS-Care-Group/mailcraft/releases/download/v${version}/mailcraft-${version}-linux-x86_64.AppImage";
-      hash = "sha256-BWTvCD/xI37KaCNQNN8Ju8PubrtYaf/lCdLL0J5T7FE=";
+      url = "https://github.com/UCSLabs/mailcraft/releases/download/v${version}/mailcraft-${version}-linux-x86_64.AppImage";
+      hash = "sha256-BVNSOlLyR9aWMQHjic4sZ2m+k7eZZEG1MfDIS/JzlJ0=";
     };
   };
 
@@ -91,7 +91,7 @@ stdenv.mkDerivation rec {
 
   meta = with lib; {
     description = "Open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP";
-    homepage = "https://github.com/UCS-Care-Group/mailcraft";
+    homepage = "https://github.com/UCSLabs/mailcraft";
     license = with licenses; [ asl20 ];
     platforms = [ "x86_64-linux" ];
     maintainers = [ ];
